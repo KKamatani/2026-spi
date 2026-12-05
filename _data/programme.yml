@@ -14,17 +14,17 @@
       end: "11:05"
       speaker: shimizu
     - start: "11:05"
-      end: "11:15"
+      end: "11:20"
       label: "休憩"
       break: true
-    - start: "11:15"
-      end: "11:35"
+    - start: "11:20"
+      end: "11:40"
       speaker: uchida
-    - start: "11:35"
-      end: "12:20"
+    - start: "11:40"
+      end: "12:25"
       speaker: koike
       commemorative: true
-    - start: "12:20"
+    - start: "12:25"
       end: "13:30"
       label: "昼食"
       break: true
