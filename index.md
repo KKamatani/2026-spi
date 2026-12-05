@@ -97,7 +97,7 @@ image: /assets/img/IMG_4837.jpeg
 <section id="abstracts" class="section-pad" aria-labelledby="abstracts-title">
   <div class="container">
     <h2 id="abstracts-title" class="h3 mb-3">講演要旨</h2>
-    <p class="text-secondary mb-4">演題・講演要旨は，決まり次第こちらに掲載します．</p>
+    <p class="text-secondary mb-4"><br></p>
     <div class="abstracts row g-4">
       {% for session in site.data.programme %}
       {% for slot in session.slots %}
