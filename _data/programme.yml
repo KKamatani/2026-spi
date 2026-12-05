@@ -36,21 +36,21 @@
       speaker: ogihara
       commemorative: true
     - start: "14:15"
-      end: "14:30"
+      end: "14:35"
       label: "コーヒーブレイク"
       break: true
-    - start: "14:30"
-      end: "15:15"
+    - start: "14:35"
+      end: "15:20"
       speaker: masuda
       commemorative: true
-    - start: "15:15"
-      end: "15:25"
+    - start: "15:20"
+      end: "15:35"
       label: "休憩"
       break: true
-    - start: "15:25"
-      end: "16:10"
+    - start: "15:35"
+      end: "16:20"
       speaker: yoshida
-    - start: "16:10"
-      end: "16:15"
+    - start: "16:20"
+      end: "16:25"
       label: "閉会"
 
